@@ -1,0 +1,10 @@
+{
+  "name": "calm-tide-perps",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "start": "node bot.mjs"
+  }
+}
